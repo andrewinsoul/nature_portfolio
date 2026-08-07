@@ -250,7 +250,7 @@ defmodule NaturePortfolio.Portfolio.Projects do
       actions: [
         %{
           label: "View Site",
-          url: "#",
+          url: "https://gloire-world.gigalixirapp.com/",
           primary: true
         }
       ]
