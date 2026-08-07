@@ -1,0 +1,158 @@
+<.navigation menu_open={@menu_open} />
+
+<main class="relative overflow-hidden bg-background text-foreground">
+  <.cluster />
+  <section class="relative flex min-h-screen items-center">
+    <.container>
+      <div class="max-w-4xl">
+        <p class="text-sm font-semibold uppercase tracking-[0.35em] text-accent">
+          Andrew (Nature) Okoye
+        </p>
+
+        <h1 class="mt-8 text-5xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
+          Building resilient software
+          where independent processes
+          work together as one.
+        </h1>
+
+        <p class="mt-10 max-w-2xl text-xl leading-9 text-muted">
+          Elixir engineer specializing in OTP, Phoenix, LiveView,
+          distributed systems, telemetry, and developer tooling.
+          I build software that makes complex backend systems
+          easier to understand, operate, and trust.
+        </p>
+
+        <div class="mt-14 flex flex-wrap gap-4">
+          <a
+            href="https://nature-world-u5nz.onrender.com/"
+            class="rounded-full bg-white px-7 py-4 font-medium text-black transition hover:scale-[1.02]"
+          >
+            Explore Nature World
+          </a>
+          <a
+            href="/resume/Andrew_Nature_Okoye_Resume.pdf"
+            target="_blank"
+            class="
+              inline-flex
+              items-center
+              rounded-full
+              border
+              border-border
+              px-6
+              py-3
+              text-sm
+              font-medium
+              transition
+              hover:border-white/30
+              hover:bg-white/[0.03]
+            "
+          >
+            Download Résumé
+          </a>
+        </div>
+      </div>
+    </.container>
+  </section>
+  <.section id="projects">
+    <.heading
+      eyebrow="Featured Projects"
+      title="Software built around the BEAM ecosystem."
+    >
+      Every project explores a different aspect of building
+      resilient, observable and distributed systems with Elixir.
+    </.heading>
+
+    <.featured_project project={@featured_project} />
+    <section class="mt-20" id="open-source">
+      <h3 class="text-2xl font-semibold">
+        Open Source
+      </h3>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-2">
+        <%= for project <- @open_source_projects do %>
+          <.project_tile project={project} />
+        <% end %>
+      </div>
+    </section>
+    <section class="mt-20">
+      <h3 class="text-2xl font-semibold">
+        Commercial Projects
+      </h3>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-2">
+        <%= for project <- @commercial_projects do %>
+          <.project_tile project={project} />
+        <% end %>
+      </div>
+    </section>
+  </.section>
+  <.section id="writing">
+    <.heading
+      eyebrow="Technical Writing"
+      title="Sharing what I've learned building distributed systems."
+    >
+      I enjoy writing about Elixir, OTP, Phoenix, LiveView, Telemetry,
+      and the lessons learned from building resilient software.
+    </.heading>
+
+    <div class="mt-16">
+      <%= for article <- @articles do %>
+        <.article_row article={article} />
+      <% end %>
+    </div>
+
+    <div class="mt-10">
+      <a
+        href="https://medium.com/@nature.exs"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-accent text-lg font-medium"
+      >
+        View all articles →
+      </a>
+    </div>
+  </.section>
+  <.section id="experience">
+    <.heading
+      eyebrow="Experience"
+      title="Building software professionally."
+    >
+      My journey from frontend engineering to building
+      resilient backend systems with Elixir.
+    </.heading>
+
+    <div class="mt-16">
+      <%= for item <- @experience do %>
+        <.experience_item experience={item} />
+      <% end %>
+    </div>
+  </.section>
+
+  <.section id="contact">
+    <.heading
+      eyebrow="Get In Touch"
+      title="Let's build something resilient."
+    >
+      Whether you're hiring, looking for a collaborator,
+      or simply want to talk about Elixir, Phoenix,
+      distributed systems, or open source, I'd love to
+      hear from you.
+    </.heading>
+
+    <div class="mt-16">
+      <%= for link <- @contact_links do %>
+        <.contact_link link={link} />
+      <% end %>
+    </div>
+
+    <footer class="mt-20 border-t border-border pt-10">
+      <p class="text-sm text-muted">
+        © {Date.utc_today().year} Andrew (Nature) Okoye
+      </p>
+
+      <p class="mt-2 text-sm text-muted">
+        Built with Elixir • Phoenix • LiveView • Tailwind CSS
+      </p>
+    </footer>
+  </.section>
+</main>

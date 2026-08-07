@@ -6,6 +6,10 @@
 @source "../js";
 @source "../../lib/nature_portfolio_web";
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* A Tailwind plugin that makes "hero-#{ICON}" classes available.
    The heroicons installation itself is managed by your mix.exs */
 @plugin "../vendor/heroicons";
@@ -100,6 +104,97 @@
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 /* Make LiveView wrapper divs transparent for layout */
-[data-phx-session], [data-phx-teleported-src] { display: contents }
+[data-phx-session],
+[data-phx-teleported-src] {
+  display: contents;
+}
+
+@theme {
+  --color-background: #09090b;
+  --color-surface: #111114;
+
+  --color-foreground: #ffffff;
+  --color-muted: #a1a1aa;
+
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  --color-accent: #0ea5e9;
+}
+
+.beam-node {
+  position: absolute;
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 9999px;
+
+  background: rgb(34 197 94 / 0.18);
+
+  box-shadow: 0 0 8px rgb(34 197 94 / 0.25);
+
+  animation: beam-pulse 7s ease-in-out infinite;
+}
+
+.beam-node:nth-child(2n) {
+  animation-delay: 1.2s;
+}
+
+.beam-node:nth-child(3n) {
+  animation-delay: 2.8s;
+}
+
+.beam-node:nth-child(5n) {
+  animation-delay: 4.5s;
+}
+
+@keyframes beam-pulse {
+  0%,
+  100% {
+    opacity: 0.08;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 0.45;
+    transform: scale(1.6);
+  }
+}
+
+.beam-links line {
+  stroke: rgb(34 197 94 / 0.18);
+  stroke-width: 1;
+}
+
+.beam-nodes circle {
+  fill: rgb(34 197 94 / 0.65);
+
+  animation: beamPulse 7s ease-in-out infinite;
+}
+
+.beam-nodes circle:nth-child(2n) {
+  animation-delay: 1s;
+}
+
+.beam-nodes circle:nth-child(3n) {
+  animation-delay: 2.5s;
+}
+
+.beam-nodes circle:nth-child(5n) {
+  animation-delay: 4s;
+}
+
+@keyframes beamPulse {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.8);
+  }
+}
 
 /* This file is for your main application CSS */

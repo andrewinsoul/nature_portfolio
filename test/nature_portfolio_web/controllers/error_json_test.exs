@@ -2,7 +2,9 @@ defmodule NaturePortfolioWeb.ErrorJSONTest do
   use NaturePortfolioWeb.ConnCase, async: true
 
   test "renders 404" do
-    assert NaturePortfolioWeb.ErrorJSON.render("404.json", %{}) == %{errors: %{detail: "Not Found"}}
+    assert NaturePortfolioWeb.ErrorJSON.render("404.json", %{}) == %{
+             errors: %{detail: "Not Found"}
+           }
   end
 
   test "renders 500" do

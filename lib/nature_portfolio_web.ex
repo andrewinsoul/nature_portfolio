@@ -17,7 +17,7 @@ defmodule NaturePortfolioWeb do
   those modules here.
   """
 
-  def static_paths, do: ~w(assets fonts images favicon.ico robots.txt)
+  def static_paths, do: ~w(assets fonts resume images favicon.ico robots.txt)
 
   def router do
     quote do
@@ -87,7 +87,20 @@ defmodule NaturePortfolioWeb do
       # Core UI components
       import NaturePortfolioWeb.CoreComponents
 
-      # Common modules used in templates
+      # Nature Portfolio UI components
+      import NaturePortfolioWeb.{
+        UI,
+        BeamCluster,
+        ProjectTile,
+        FeaturedProject,
+        ArticleRow,
+        ExperienceItem,
+        ContactLink,
+        Navigation
+      }
+
+      import NaturePortfolioWeb.NatureWorld.Preview
+
       alias Phoenix.LiveView.JS
       alias NaturePortfolioWeb.Layouts
 
