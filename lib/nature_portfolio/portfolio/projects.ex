@@ -24,7 +24,7 @@ defmodule NaturePortfolio.Portfolio.Projects do
       actions: [
         %{
           label: "Live Demo",
-          url: "https://nature-world-u5nz.onrender.com/",
+          url: "https://nature-portfolio.fly.dev/",
           primary: true
         },
         %{
