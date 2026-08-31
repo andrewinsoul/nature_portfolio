@@ -1,0 +1,5 @@
+app = "nature-portfolio"
+primary_region = "ams"
+
+[build]
+# ...
