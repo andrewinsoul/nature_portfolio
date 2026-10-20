@@ -35,6 +35,38 @@ defmodule NaturePortfolio.Portfolio.Projects do
       ]
     },
     %{
+      slug: "fgbmfi-connect",
+      title: "FGBMFI Connect",
+      category: :independent,
+      status: "In Development",
+      headline: "Building a connected fellowship experience.",
+      description: """
+      A fellowship platform built as an Elixir umbrella application, with
+      a Phoenix-powered API and a Hologram frontend. The project explores
+      Elixir-first interactive UI, reusable components, and clear boundaries
+      between the web experience and backend services.
+      """,
+      technologies: [
+        "Elixir",
+        "Hologram",
+        "Phoenix",
+        "PostgreSQL",
+        "OTP"
+      ],
+      actions: [
+        %{
+          label: "Learn More",
+          url: "https://fellowship-api.fly.dev",
+          primary: true
+        },
+        %{
+          label: "GitHub",
+          url: "https://github.com/andrewinsoul/fellowship_project",
+          primary: false
+        }
+      ]
+    },
+    %{
       slug: "nature-ui",
       title: "NatureUI",
       category: :open_source,
@@ -265,6 +297,10 @@ defmodule NaturePortfolio.Portfolio.Projects do
 
   def open_source do
     Enum.filter(@projects, &(&1.category == :open_source))
+  end
+
+  def independent do
+    Enum.filter(@projects, &(&1.category == :independent))
   end
 
   def commercial do

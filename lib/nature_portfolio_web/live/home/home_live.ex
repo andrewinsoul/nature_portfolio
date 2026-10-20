@@ -17,6 +17,7 @@ defmodule NaturePortfolioWeb.HomeLive do
      |> assign(
        featured_project: Projects.featured(),
        open_source_projects: Projects.open_source(),
+       independent_projects: Projects.independent(),
        commercial_projects: Projects.commercial(),
        articles: Articles.featured(),
        experience: Experience.all(),
