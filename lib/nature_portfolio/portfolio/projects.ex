@@ -67,6 +67,39 @@ defmodule NaturePortfolio.Portfolio.Projects do
       ]
     },
     %{
+      slug: "trace-meet",
+      title: "TraceMeet",
+      category: :independent,
+      status: "In Development",
+      headline: "Advisor meetings into actionable follow-ups.",
+      description: """
+      TraceMeet transforms meeting transcripts into structured, evidence-backed decisions, action items, commitments,
+      risks, and unresolved questions. Advisors review, edit, approve, and track AI-generated findings,
+      turning conversations into auditable client follow-up workflows.
+      """,
+      technologies: [
+        "Elixir",
+        "Liveview",
+        "Phoenix",
+        "PostgreSQL",
+        "OTP",
+        "Oban",
+        "AI Integration"
+      ],
+      actions: [
+        %{
+          label: "Learn More",
+          url: "https://trace-meet.fly.dev/",
+          primary: true
+        },
+        %{
+          label: "GitHub",
+          url: "https://github.com/andrewinsoul/trace_meet",
+          primary: false
+        }
+      ]
+    },
+    %{
       slug: "nature-ui",
       title: "NatureUI",
       category: :open_source,
